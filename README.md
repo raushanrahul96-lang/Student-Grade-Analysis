@@ -65,19 +65,19 @@ The dataset contains:
 
 ### Student Total Marks
 
-![Student Marks](images/student_total_marks.png)
+<img width="800" height="500" alt="Image" src="https://github.com/user-attachments/assets/7d4cfb85-f011-475e-93e6-2ec09def666a" />
 
 ---
 
 ### Grade Distribution
 
-![Grades](images/grade_distribution.png)
+<img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/39bb3f75-685e-45f4-a2db-d14a9cd652e0" />
 
 ---
 
 ### Subject Average
 
-![Subject Average](images/subject_average.png)
+<img width="600" height="500" alt="Image" src="https://github.com/user-attachments/assets/7a66b9e4-345e-4662-ae24-fdd126a7013d" />
 
 ---
 
